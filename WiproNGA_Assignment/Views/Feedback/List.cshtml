@@ -1,0 +1,22 @@
+﻿@model List<WiproNGA_Assignment.Models.Feedback>
+
+<h2>All Feedback</h2>
+
+<table class="table">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Rating</th>
+        <th>Comments</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Name</td>
+            <td>@item.Email</td>
+            <td>@item.Rating</td>
+            <td>@item.Comments</td>
+        </tr>
+    }
+</table>
